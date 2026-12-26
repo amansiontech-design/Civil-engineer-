@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Divya Lambat | Civil Engineer</title>
+  <meta name="description" content="Divya Lambat, civil engineer. Planning, structural design and construction supervision for homes and commercial buildings.">
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-line"></div>
+
+  <header class="nav">
+    <a href="#top" class="brand">Divya Lambat<small>Civil Engineer</small></a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#build">Process</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="btn">Book a consultation</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Homes engineered to outlast generations</h1>
+      <p>Planning, structural design and site supervision by Divya Lambat, from the first survey to the final handover.</p>
+      <div class="actions">
+        <a href="#contact" class="btn">Discuss your project</a>
+        <a href="#build" class="btn ghost">Watch a house rise</a>
+      </div>
+      <canvas class="hero-house" aria-hidden="true"></canvas>
+    </section>
+
+    <section id="build" class="build">
+      <div class="stage">
+        <canvas id="house" aria-label="3D house being built as you scroll"></canvas>
+        <div class="step">
+          <h2 id="stepTitle">Survey and layout</h2>
+          <p id="stepText">The plot is measured and marked.</p>
+          <div class="bar"><i id="progress"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="wrap">
+      <h2>What we take responsibility for</h2>
+      <ul class="services">
+        <li><h3>Structural design</h3><p>RCC and steel design for safe, economical frames.</p></li>
+        <li><h3>Architectural planning</h3><p>Functional floor plans, elevations and 3D views.</p></li>
+        <li><h3>Estimation and costing</h3><p>Clear bills of quantities before work begins.</p></li>
+        <li><h3>Site supervision</h3><p>Material checks and quality control at every stage.</p></li>
+        <li><h3>Turnkey construction</h3><p>One point of contact from foundation to finishing.</p></li>
+        <li><h3>Renovation and repair</h3><p>Assessment, strengthening and waterproofing.</p></li>
+      </ul>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>Design concepts</h2>
+      <div class="projects">
+        <article><canvas class="model" data-type="villa"></canvas><h3>The Courtyard Villa</h3><p>Two-storey family residence with a deep shaded terrace.</p></article>
+        <article><canvas class="model" data-type="modern"></canvas><h3>The Terrace House</h3><p>Flat-roof modern home with wide glazing.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <div>
+        <h2>Tell us about your plot</h2>
+        <p>Share a few details and we will suggest the next step.</p>
+      </div>
+      <form id="form">
+        <input name="name" placeholder="Your name" aria-label="Your name" required>
+        <input name="phone" type="tel" placeholder="Phone number" aria-label="Phone number" required>
+        <select name="type" aria-label="Project type">
+          <option>New house</option><option>Commercial building</option><option>Renovation</option>
+        </select>
+        <textarea name="msg" rows="4" placeholder="Plot size, location, budget" aria-label="Project details"></textarea>
+        <button class="btn">Send enquiry</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div><p class="brand">Divya Lambat<small>Civil Engineer</small></p><p>Strong foundations. Honest estimates. Careful execution.</p></div>
+      <div><h3>Explore</h3><a href="#build">Process</a><a href="#services">Services</a><a href="#projects">Projects</a></div>
+      <div><h3>Contact</h3><a id="fPhone" href="#contact">Send an enquiry</a><a id="fMail" href="#contact">Request a callback</a></div>
+    </div>
+    <p class="copy">© <span id="year"></span> Divya Lambat. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
